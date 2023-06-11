@@ -97,3 +97,8 @@ We welcome contributions from the community! If you're interested in enhancing E
 EmergencyConnect is released under the [MIT License](LICENSE).
 
 ---
+
+## Development log
+
+### 2023-06-11
+- Simplify the dependency version so the error survives the round trip instead of being flattened.
