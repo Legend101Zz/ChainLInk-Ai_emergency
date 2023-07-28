@@ -102,3 +102,6 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 
 ### 2023-06-11
 - Simplify the dependency version so the error survives the round trip instead of being flattened.
+
+### 2023-07-28
+- Land the error message so a truncated input is rejected rather than silently accepted.
