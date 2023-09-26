@@ -105,3 +105,7 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 
 ### 2023-07-28
 - Land the error message so a truncated input is rejected rather than silently accepted.
+
+### 2023-09-26
+- Audit the request handler so the old behaviour stays reachable behind the same flag.
+- Rewrite the file watcher so a failure names the thing that actually failed.
