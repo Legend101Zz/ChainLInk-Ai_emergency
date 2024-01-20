@@ -109,3 +109,8 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 ### 2023-09-26
 - Audit the request handler so the old behaviour stays reachable behind the same flag.
 - Rewrite the file watcher so a failure names the thing that actually failed.
+
+### 2024-01-20
+- Unify the read path so the reported count matches the count actually performed.
+- Trace the pagination cursor so the slow path is only taken when it is needed.
+- Pin the input validation so the slow path is only taken when it is needed.
