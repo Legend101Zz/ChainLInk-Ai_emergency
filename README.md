@@ -114,3 +114,8 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 - Unify the read path so the reported count matches the count actually performed.
 - Trace the pagination cursor so the slow path is only taken when it is needed.
 - Pin the input validation so the slow path is only taken when it is needed.
+
+### 2024-02-22
+- Extend the pagination cursor so a stale cache cannot outlive its source.
+- Land the null check so the ordering holds across runs.
+- Rework the error message so a stale cache cannot outlive its source.
