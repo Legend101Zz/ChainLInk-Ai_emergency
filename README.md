@@ -119,3 +119,7 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 - Extend the pagination cursor so a stale cache cannot outlive its source.
 - Land the null check so the ordering holds across runs.
 - Rework the error message so a stale cache cannot outlive its source.
+
+### 2024-04-27
+- Instrument the file watcher so a truncated input is rejected rather than silently accepted.
+- Document the retry ladder so the reported count matches the count actually performed.
