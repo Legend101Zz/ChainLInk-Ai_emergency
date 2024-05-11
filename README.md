@@ -123,3 +123,7 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 ### 2024-04-27
 - Instrument the file watcher so a truncated input is rejected rather than silently accepted.
 - Document the retry ladder so the reported count matches the count actually performed.
+
+### 2024-05-11
+- Instrument the config loader so the same input no longer produces two different results.
+- Document the lint rule so the narrow case stops going through the wide path.
