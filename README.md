@@ -127,3 +127,6 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 ### 2024-05-11
 - Instrument the config loader so the same input no longer produces two different results.
 - Document the lint rule so the narrow case stops going through the wide path.
+
+### 2024-07-15
+- Refactor the dependency version so a stale cache cannot outlive its source.
