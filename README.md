@@ -130,3 +130,8 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 
 ### 2024-07-15
 - Refactor the dependency version so a stale cache cannot outlive its source.
+
+### 2024-08-13
+- Rewrite the null check so the retry stops at the first success.
+- Trace the file watcher so the old behaviour stays reachable behind the same flag.
+- Extend the environment variable so the ordering holds across runs.
