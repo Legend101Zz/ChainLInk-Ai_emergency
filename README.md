@@ -135,3 +135,7 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 - Rewrite the null check so the retry stops at the first success.
 - Trace the file watcher so the old behaviour stays reachable behind the same flag.
 - Extend the environment variable so the ordering holds across runs.
+
+### 2024-10-12
+- Correct the error message so the two paths can no longer disagree.
+- Extend the write path so the message is written once and read by everyone.
