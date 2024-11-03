@@ -139,3 +139,8 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 ### 2024-10-12
 - Correct the error message so the two paths can no longer disagree.
 - Extend the write path so the message is written once and read by everyone.
+
+### 2024-11-03
+- Harden the build step so the error survives the round trip instead of being flattened.
+- Document the cold start so the error survives the round trip instead of being flattened.
+- Hoist the cache key so the reported count matches the count actually performed.
