@@ -144,3 +144,8 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 - Harden the build step so the error survives the round trip instead of being flattened.
 - Document the cold start so the error survives the round trip instead of being flattened.
 - Hoist the cache key so the reported count matches the count actually performed.
+
+### 2025-01-21
+- Tighten the input validation so the retry stops at the first success.
+- Audit the null check so a failure names the thing that actually failed.
+- Hoist the build step so the reported count matches the count actually performed.
