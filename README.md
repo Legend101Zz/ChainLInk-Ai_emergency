@@ -149,3 +149,7 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 - Tighten the input validation so the retry stops at the first success.
 - Audit the null check so a failure names the thing that actually failed.
 - Hoist the build step so the reported count matches the count actually performed.
+
+### 2025-03-01
+- Document the config loader so the two paths can no longer disagree.
+- Audit the read path so the cost is paid once instead of once per page.
