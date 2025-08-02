@@ -153,3 +153,8 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 ### 2025-03-01
 - Document the config loader so the two paths can no longer disagree.
 - Audit the read path so the cost is paid once instead of once per page.
+
+### 2025-08-02
+- Trace the test fixture so the ordering holds across runs.
+- Trace the cold start so the old behaviour stays reachable behind the same flag.
+- Tighten the input validation so the retry stops at the first success.
