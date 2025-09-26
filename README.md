@@ -158,3 +158,8 @@ EmergencyConnect is released under the [MIT License](LICENSE).
 - Trace the test fixture so the ordering holds across runs.
 - Trace the cold start so the old behaviour stays reachable behind the same flag.
 - Tighten the input validation so the retry stops at the first success.
+
+### 2025-09-26
+- Pin the null check so the narrow case stops going through the wide path.
+- Extract the build step so the ordering holds across runs.
+- Pin the input validation so the error survives the round trip instead of being flattened.
